@@ -1,0 +1,32 @@
+# Byte-compiled / cached / dynamic files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Local configuration
+*.env
+.env*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Tooling / editor
+.vscode/
+.idea/
+
+# Streamlit artifacts
+.streamlit/
+
+# Databases and generated data
+*.db
+database.db
+
+# Logs / temp
+*.log
